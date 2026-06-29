@@ -1,0 +1,6 @@
+geemap earthengine-api
+tifffile imagecodecs
+opencv-python-headless
+rasterio 
+numpy 
+opencv-python
